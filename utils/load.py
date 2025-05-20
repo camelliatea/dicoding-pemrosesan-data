@@ -4,9 +4,9 @@ import io
 import gspread
 from google.oauth2.service_account import Credentials
 
-SCOPES = ['https://www.googleapis.com/auth/spreadsheets']
-SERVICE_ACCOUNT_FILE = 'dicoding-data-processing-8347e4f2713e.json'
-SHEET_KEY = '1Y6KXtnPcSexAl_puv-aV7s3vOfLA8yygj966vFE7tdg'
+SCOPES = ['']
+SERVICE_ACCOUNT_FILE = ''
+SHEET_KEY = ''
 
 def setup_gsheet():
     """
