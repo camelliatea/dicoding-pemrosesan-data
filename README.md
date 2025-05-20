@@ -1,5 +1,9 @@
 # Proyek Pemrosesan Data
 
+A modular ETL pipeline project developed in Python to automate the process of extracting, transforming, and loading product data from [Fashion-Studio Website](https://fashion-studio.dicoding.dev/). The pipeline collects product listings across 50 pages and processes over 1,000 items into a clean, structured dataset suitable for analysis or storage.
+
+
+
 ## Cara Menjalankan Script ETL pipeline.
 1. Buat Virtual Environment
 
