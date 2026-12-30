@@ -4,9 +4,9 @@ import io
 import gspread
 from google.oauth2.service_account import Credentials
 
-SCOPES = ['']
-SERVICE_ACCOUNT_FILE = ''
-SHEET_KEY = ''
+SCOPES = ['SCOPES']
+SERVICE_ACCOUNT_FILE = 'SERVICE_ACCOUNT_FILE'
+SHEET_KEY = 'SHEET_KEY'
 
 def setup_gsheet():
     """
