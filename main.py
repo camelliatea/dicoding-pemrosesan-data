@@ -6,7 +6,7 @@ from utils.load import save_to_csv, save_to_gsheet, load_to_postgresql
 def main():
     
     base_url = 'https://fashion-studio.dicoding.dev/'
-    db_url = 'postgresql+psycopg2://postgres:admin123@localhost:5432/fashion_studio'
+    db_url = DB_URL
     table_name ='fashion_studio'
     filename = 'products.csv'
 
